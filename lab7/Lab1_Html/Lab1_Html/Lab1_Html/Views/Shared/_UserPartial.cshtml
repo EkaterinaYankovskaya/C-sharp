@@ -1,0 +1,43 @@
+﻿@using Lab1_Html.DAL.Entities
+@using Microsoft.AspNetCore.Identity
+@inject SignInManager<ApplicationUser> SignInManager
+
+@if (SignInManager.IsSignedIn(User))
+{
+    <div class="d-flex align-items-center ms-auto">
+        @await Component.InvokeAsync("Cart")
+
+        <div class="dropdown">
+            <a class="nav-link dropdown-toggle text-light d-flex align-items-center" href="#" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false">
+                <img src="~/images/avatar.png" width="30" height="30" alt="User" class="rounded" />
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownMenuButton">
+                <li class="dropdown-item-text d-flex align-items-center">
+                    <img src="~/images/avatar.png" width="50" height="50" alt="User" class="rounded me-2" />
+                    <span>@User.Identity?.Name</span>
+                </li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                    <a class="dropdown-item" asp-controller="Product" asp-action="UserProducts">Мои товары</a>
+                </li>
+                <li>
+                    <form asp-controller="Account" asp-action="Logout" method="post" asp-route-returnUrl="@ViewContext.HttpContext.Request.Path" class="m-0">
+                        @Html.AntiForgeryToken()
+                        <button type="submit" class="dropdown-item">Выйти</button>
+                    </form>
+                </li>
+            </ul>
+        </div>
+    </div>
+}
+else
+{
+    <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+            <a class="nav-link" asp-controller="Account" asp-action="Login">Войти</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" asp-controller="Account" asp-action="Register">Зарегистрироваться</a>
+        </li>
+    </ul>
+}
