@@ -1,0 +1,11 @@
+﻿@page
+@model Lab1_Html.Areas.Admin.Pages.IndexModel
+@{
+    ViewData["Title"] = "Администрирование";
+}
+
+<div class="container mt-4">
+    <h1>Панель администрирования</h1>
+    <p>Доступ разрешён для роли <strong>Admin</strong>.</p>
+    <a asp-controller="Home" asp-action="Index" class="btn btn-secondary">На главную</a>
+</div>
