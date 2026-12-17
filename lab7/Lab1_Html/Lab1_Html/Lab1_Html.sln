@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37628.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab1_Html", "Lab1_Html\Lab1_Html.csproj", "{1F9DC4FB-74F2-457C-95E1-CBAFB7A1941B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab1_Html.DAL", "Lab1_Html.DAL\Lab1_Html.DAL.csproj", "{3BD09BDB-E826-46AC-A5BD-2257B16E037D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1F9DC4FB-74F2-457C-95E1-CBAFB7A1941B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F9DC4FB-74F2-457C-95E1-CBAFB7A1941B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F9DC4FB-74F2-457C-95E1-CBAFB7A1941B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F9DC4FB-74F2-457C-95E1-CBAFB7A1941B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3BD09BDB-E826-46AC-A5BD-2257B16E037D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3BD09BDB-E826-46AC-A5BD-2257B16E037D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3BD09BDB-E826-46AC-A5BD-2257B16E037D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3BD09BDB-E826-46AC-A5BD-2257B16E037D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5A05F83E-5672-41AA-809E-29977E64163D}
+	EndGlobalSection
+EndGlobal
